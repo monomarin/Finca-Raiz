@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    /* Brand Colors - Cundinamarca Real Estate */
+    --brand-primary: #013423;
+    /* Deep Forest */
+    --brand-secondary: #26D07C;
+    /* Vibrant Mint */
+    --brand-accent: #B3472D;
+    /* Bogotá Brick */
+    --brand-surface: #F4F7F6;
+    /* Soft Gray */
+    --brand-text: #1A1A1A;
+
+    --background: #FFFFFF;
+    --foreground: #1A1A1A;
+
+    --card: #FFFFFF;
+    --card-foreground: #1A1A1A;
+
+    --popover: #FFFFFF;
+    --popover-foreground: #1A1A1A;
+
+    --primary: var(--brand-primary);
+    --primary-foreground: #FFFFFF;
+
+    --secondary: var(--brand-secondary);
+    --secondary-foreground: #013423;
+
+    --muted: #F4F7F6;
+    --muted-foreground: #666666;
+
+    --accent: var(--brand-accent);
+    --accent-foreground: #FFFFFF;
+
+    --destructive: #EF4444;
+    --destructive-foreground: #FFFFFF;
+
+    --border: #E5E7EB;
+    --input: #E5E7EB;
+    --ring: var(--brand-secondary);
+
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: #012015;
+    --foreground: #F4F7F6;
+
+    --primary: #26D07C;
+    --primary-foreground: #013423;
+
+    --card: #013423;
+    --card-foreground: #F4F7F6;
+
+    --border: #024D34;
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-secondary: var(--brand-secondary);
+  --color-brand-accent: var(--brand-accent);
+  --color-brand-surface: var(--brand-surface);
+
+  --font-cosmic: var(--font-cosmic);
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-heading: "Montserrat", sans-serif;
+
+  --color-neon-blue: #00F0FF;
+  --color-neon-purple: #BC13FE;
+  --color-deep-space: #011826;
+
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+
+  --shadow-soft: 0 4px 6px rgba(0, 0, 0, 0.05), 0 10px 15px rgba(0, 0, 0, 0.1);
+  --shadow-neon: 0 0 20px rgba(38, 208, 124, 0.3);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+}
